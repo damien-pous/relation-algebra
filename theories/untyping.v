@@ -384,13 +384,13 @@ Proof.
 Qed.
 
 Lemma eval_one' n m z: eval n m 1 z -> n=m.
-Proof. inversion 1. assumption. Qed.
+Proof. inversion 1; auto. Qed.
 
 Lemma eval_itr' n m x z: eval n m (x^+) z -> n=m.
-Proof. inversion 1. assumption. Qed.
+Proof. inversion 1; auto. Qed.
 
 Lemma eval_str' n m x z: eval n m (x^* ) z -> n=m.
-Proof. inversion 1. assumption. Qed.
+Proof. inversion 1; auto. Qed.
 
 Lemma eval_var' n m a z: eval n m (e_var a) z -> n=s a /\ m=t a.
 Proof. inversion 1. auto. Qed.
